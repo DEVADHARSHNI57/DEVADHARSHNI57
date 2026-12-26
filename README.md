@@ -1,6 +1,6 @@
 <div align="center">
 
-# Deva Dhàrshini
+# DEVADHARSHNI
 
 **Entry-level .NET Developer | C# · ASP.NET Core · REST APIs**
 
