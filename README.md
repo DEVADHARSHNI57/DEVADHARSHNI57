@@ -1,12 +1,11 @@
 <div align="center">
 
-# Deva Dhàrshini
+# DEVADHARSHNI
 
 **Aspiring .NET Full Stack Developer · Backend and embedded systems builder**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=9D4EDD&center=true&vCenter=true&width=420&lines=C%23+and+ASP.NET+Core;Entity+Framework+Core+%2B+SQL+Server;Java%2C+Spring+Boot+and+REST+APIs;ESP32+and+IoT+projects" alt="C# and ASP.NET Core, Entity Framework Core and SQL Server, Java and Spring Boot, ESP32 and IoT projects" />
 
-Final-year Electrical and Electronics Engineering student (class of 2027), seeking an entry-level .NET Full Stack Developer role.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7B2CBF?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://devadharshni57.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A189A?style=for-the-badge)](https://www.linkedin.com/in/devadharshni-c)
